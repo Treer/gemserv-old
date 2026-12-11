@@ -1,3 +1,9 @@
+I've replaced this repo with https://github.com/Treer/gemserv in order for it to be linked to other people's copies in github's fork tree. Go there.
+
+---
+
+my unofficial github copy of https://git.sr.ht/~int80h/gemserv, with some vibe-coded security hardening
+
 # Gemserv
 
 A gemini server written in rust.
